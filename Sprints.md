@@ -1,0 +1,20 @@
+# Sprints
+Los Sprints consisten en tareas definidas en el [Backlog](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Backlog) (un par de ellas) y desglosadas en subtareas más sencillas que se reparten entre los miembros del grupo para llevarlas a cabo.
+En cada una de las versiones del proyecto se han ido definiendo los sucesivos Sprints y modificandolos en caso necesario.
+
+### Versión 1.0
+* Sprint 1: Diseño e implementación de la base de datos.
+
+### Versión 1.1
+* Sprint 1:
+  * Crear modelo ER en papel y en el programa DIA. 
+  * Crear la base de datos con MySQL Workbench.
+
+### Versión 1.2
+* Sprint 1 (finalizado):
+  * Crear modelo ER en papel y en el programa DIA. 
+  * Crear la base de datos con MySQL Workbench.
+* Sprint 2:  
+  * Crear el diagrama de clases y el diagrama de casos de uso.
+  * Introducir datos en la base de datos y realizar consultas para comprobar que funciona.
+  * Realizar un repositorio y la documentación.
