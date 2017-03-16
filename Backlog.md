@@ -1,5 +1,8 @@
 # Backlog
 A lo largo de las diferentes reuniones en que se definen los [Sprints](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints), nos hemos ido dando cuanta de que algunas tareas no estaban definidas correctamente en el Backlog. Por ello, hemos creado varias versiones del mismo a lo largo del proyecto.  
+
+***
+
 >Contenidos:  
 >>[Backlog 1.0](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Backlog#backlog-10)  
 >>[Backlog 1.1](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Backlog#backlog-11)  
