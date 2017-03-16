@@ -1,5 +1,6 @@
 # Proyecto Tienda de Camisetas
 El objetivo del proyecto es diseñar y crear un portal de comercio electrónico para poner a la venta productos de una empresa. En nuestro caso el producto será ropa (en un principio solo camisetas).
+[Participantes](https://github.com/CarlosCamposF/proyectoLucatic/wiki#Participantes)
 
 ### Tecnología
 Para realizar el proyecto se emplearán  las siguientes tecnologías:
