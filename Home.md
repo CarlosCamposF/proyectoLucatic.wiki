@@ -19,7 +19,7 @@ Para realizar el proyecto se emplearán  las siguientes tecnologías:
 El proyecto se desarrollará utilizando un proceso Scrum en que se definirán todas las actividades a realizar en un [Backlog](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Backlog) del que se irán realizando tareas agrupadas en [Sprints](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints).
 
 ### Participantes
-Los alumnos que llevarána acabo el proyecto son:
+Los alumnos que llevarán a acabo el proyecto son:
 * Carlos Campos
 * Gorka García
 * Juan Antonio Barroso
