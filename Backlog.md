@@ -1,5 +1,5 @@
 # Backlog
-A lo largo de las diferentes reuniones en que se definen los Sprints, nos hemos ido dando cuanta de que algunas tareas no estaban definidas correctamente en el Backlog. Por ello, hemos creado varias versiones del mismo a lo largo del proyecto.
+A lo largo de las diferentes reuniones en que se definen los [Sprints](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints), nos hemos ido dando cuanta de que algunas tareas no estaban definidas correctamente en el Backlog. Por ello, hemos creado varias versiones del mismo a lo largo del proyecto.
 
 ### Backlog 1.0:
 * Diseño e implementación de la base de datos
