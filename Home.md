@@ -12,7 +12,7 @@ Para realizar el proyecto se emplearán  las siguientes tecnologías:
 * Eclipse
 
 ### Metodología
-El proyecto se desarrollará utilizando un proceso Scrum en que se definirán todas las actividades a realizar en un Backlog del que se irán realizando tareas agrupadas en [Sprints](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints).
+El proyecto se desarrollará utilizando un proceso Scrum en que se definirán todas las actividades a realizar en un [Backlog](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Backlog) del que se irán realizando tareas agrupadas en [Sprints](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints).
 
 ### Participantes
 Los alumnos que llevarána acabo el proyecto son:
