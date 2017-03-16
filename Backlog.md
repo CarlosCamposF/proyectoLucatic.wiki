@@ -8,6 +8,8 @@ A lo largo de las diferentes reuniones en que se definen los [Sprints](https://g
 >>[Backlog 1.1](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Backlog#backlog-11)  
 >>[Backlog 1.2](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Backlog#backlog-12)  
 
+***
+
 ### Backlog 1.0:
 * Diseño e implementación de la base de datos
 * Definir tipo de ropa a vender
