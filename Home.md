@@ -19,6 +19,7 @@ Para realizar el proyecto se emplearán  las siguientes tecnologías:
 * JDBC (MySQL)
 * Tomcat
 * Eclipse
+* Dia
 
 ### Metodología
 El proyecto se desarrollará utilizando un proceso Scrum en que se definirán todas las actividades a realizar en un [Backlog](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Backlog) del que se irán realizando tareas agrupadas en [Sprints](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints).
