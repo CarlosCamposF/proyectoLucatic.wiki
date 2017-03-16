@@ -13,4 +13,5 @@ En la base de datos también se desarrollarán las relaciones entre las diferent
 Uno de los primeros pasos en la realización del proyecto fue el diseño de un modelo entidad-relación (ER) sobre el que se construiría la base de datos más adelante.
 El aspecto final de nuestro modelo ER es el siguiente.
 
+
 ### Tablas de la base de datos
