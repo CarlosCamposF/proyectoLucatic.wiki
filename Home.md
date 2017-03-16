@@ -4,8 +4,8 @@ El objetivo del proyecto es diseñar y crear un portal de comercio electrónico 
 ***
 
 >Contenidos:  
->>[Tecnología](https://github.com/CarlosCamposF/proyectoLucatic/wiki#tecnologia)  
->>[Metodología](https://github.com/CarlosCamposF/proyectoLucatic/wiki#metodologia)  
+>>[Tecnología](https://github.com/CarlosCamposF/proyectoLucatic/wiki#tecnología)  
+>>[Metodología](https://github.com/CarlosCamposF/proyectoLucatic/wiki#metodología)  
 >>[Participantes](https://github.com/CarlosCamposF/proyectoLucatic/wiki#participantes)  
 
 ***
