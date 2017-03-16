@@ -6,7 +6,7 @@ En cada una de las versiones del proyecto se han ido definiendo los sucesivos Sp
 
 >Contenidos:  
 >>[Versión 1.0](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-10)  
->>[Versión 1.1](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-11) 
+>>[Versión 1.1](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-11)   
 >>[Versión 1.2](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-12) 
 
 ***
