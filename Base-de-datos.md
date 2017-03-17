@@ -19,3 +19,16 @@ A continuación se muestran las diferentes tablas que se incluyen en la base de 
   * nombre VARCHAR(45)
   * dibujo VARCHAR(80)
   * prodid INT(11)
+* Categoría:
+  * idcategoria INT(11)
+  * VARCHAR(45)
+* Cliente
+  * idcliente INT(11)
+  * nombre VARCHAR(45)
+  * apellido VARCHAR(45)
+  * dni INT(9)
+  * direccion VARCHAR(80)
+  * correo VARCHAR(60)
+  * telefono1 INT(11)
+  * telefono2 INT(11)
+  * usuario INT(11)
