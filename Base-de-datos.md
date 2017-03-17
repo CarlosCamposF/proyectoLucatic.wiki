@@ -32,3 +32,11 @@ A continuación se muestran las diferentes tablas que se incluyen en la base de 
   * telefono1 INT(11)
   * telefono2 INT(11)
   * usuario INT(11)
+* Detalle_compra:
+  * iddetalle_compra INT(11)
+  * cantidad INT(11)
+  * precio FLOAT
+  * factura INT(11)
+  * producto INT(11)
+* Producto:
+  * idproducto INT(11)
