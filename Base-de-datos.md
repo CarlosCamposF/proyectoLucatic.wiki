@@ -11,9 +11,11 @@ En la base de datos también se desarrollarán las relaciones entre las diferent
 
 ### Modelo ER
 Uno de los primeros pasos en la realización del proyecto fue el diseño de un modelo entidad-relación (ER) sobre el que se construiría la base de datos más adelante.
-El aspecto final de nuestro modelo ER es el siguiente.  
-
-
-
 
 ### Tablas de la base de datos
+A continuación se muestran las diferentes tablas que se incluyen en la base de datos así como sus columnas y sus formatos:
+* Camiseta
+  * idcamiseta INT(11)
+  * nombre VARCHAR(45)
+  * dibujo VARCHAR(80)
+  * prodid INT(11)
