@@ -21,7 +21,7 @@ A continuación se muestran las diferentes tablas que se incluyen en la base de 
   * prodid INT(11)
 * Categoría:
   * idcategoria INT(11)
-  * VARCHAR(45)
+  * nombre VARCHAR(45)
 * Cliente
   * idcliente INT(11)
   * nombre VARCHAR(45)
@@ -40,3 +40,8 @@ A continuación se muestran las diferentes tablas que se incluyen en la base de 
   * producto INT(11)
 * Producto:
   * idproducto INT(11)
+  * descripcion CHAR(60)
+  * categoria INT(11)
+  * genero INT(11)
+  * talla INT(11)
+  * color INT(11)
