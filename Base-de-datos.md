@@ -45,3 +45,17 @@ A continuación se muestran las diferentes tablas que se incluyen en la base de 
   * genero INT(11)
   * talla INT(11)
   * color INT(11)
+  * precio FLOAT
+* Rol:
+  * idrol INT(11)
+  * nombre VARCHAR(45)
+* Stock:
+  * idstock INT(11)
+  * cantidad INT(11)
+  * produc INT(11)
+* Talla:
+  * idtalla INT(11)
+  * nombre VARCHAR(45)
+* Tipo_pago:
+  * idtipo_pago INT(11)
+  * nombre VARCHAR(45)
