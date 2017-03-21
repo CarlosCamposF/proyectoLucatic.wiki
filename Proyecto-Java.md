@@ -13,7 +13,7 @@ Todas estas clases incluyen geters y seters, algunas de ellas tienen atributos q
 
 ### control
 
-## model
+### model
 Las clases incluidas en este paquete se utilizan para crear los atributos de algunas clases del paquete beans.
 * Categoría
 * Color
