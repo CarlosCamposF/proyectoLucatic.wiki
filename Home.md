@@ -26,8 +26,8 @@ El proyecto se desarrollará utilizando un proceso Scrum en que se definirán to
 
 ### Participantes
 Los alumnos que llevarán a acabo el proyecto son:
+* Juan Antonio Barroso
 * Carlos Campos
 * Gorka García
-* Juan Antonio Barroso
 * Antonio Sánchez
 * Pablo Torralba
