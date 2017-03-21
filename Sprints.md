@@ -21,7 +21,7 @@ En cada una de las versiones del proyecto se han ido definiendo los sucesivos Sp
   * Crear la base de datos con MySQL Workbench.
 
 ### Versión 1.2
-* Sprint 1 (finalizado):
+* Sprint 1 (finalizado el martes 14):
   * Crear modelo ER en papel y en el programa DIA. 
   * Crear la base de datos con MySQL Workbench.
 * Sprint 2:  
@@ -29,10 +29,10 @@ En cada una de las versiones del proyecto se han ido definiendo los sucesivos Sp
   * Introducir datos en la base de datos y realizar consultas para comprobar que funciona.
   * Realizar un repositorio y la documentación.
 ### Versión 1.3
-* Sprint 1 (finalizado):
+* Sprint 1 (finalizado el martes 14):
   * Crear modelo ER en papel y en el programa DIA. 
   * Crear la base de datos con MySQL Workbench.
-* Sprint 2 (finalizado):  
+* Sprint 2 (finalizado el jueves 16):  
   * Crear el diagrama de clases y el diagrama de casos de uso.
   * Introducir datos en la base de datos y realizar consultas para comprobar que funciona.
   * Realizar un repositorio y la documentación.
