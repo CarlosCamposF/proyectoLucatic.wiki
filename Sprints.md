@@ -8,6 +8,7 @@ En cada una de las versiones del proyecto se han ido definiendo los sucesivos Sp
 >>[Versión 1.0](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-10)  
 >>[Versión 1.1](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-11)   
 >>[Versión 1.2](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-12) 
+>>[Versión 1.3](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-13) 
 
 ***
 
@@ -27,3 +28,18 @@ En cada una de las versiones del proyecto se han ido definiendo los sucesivos Sp
   * Crear el diagrama de clases y el diagrama de casos de uso.
   * Introducir datos en la base de datos y realizar consultas para comprobar que funciona.
   * Realizar un repositorio y la documentación.
+### Versión 1.3
+* Sprint 1 (finalizado):
+  * Crear modelo ER en papel y en el programa DIA. 
+  * Crear la base de datos con MySQL Workbench.
+* Sprint 2 (finalizado):  
+  * Crear el diagrama de clases y el diagrama de casos de uso.
+  * Introducir datos en la base de datos y realizar consultas para comprobar que funciona.
+  * Realizar un repositorio y la documentación.
+* Sprint 3:
+  * Implementar clases
+  * Implementar DAO
+  * Backoffice
+  * Diseño frontend (index)
+  * Diseño e implementación de menús
+  * Test backoffice
