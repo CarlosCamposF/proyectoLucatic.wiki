@@ -1,4 +1,9 @@
 # Proyecto en Java
+### Diagrama de clases
+El primer paso antes de empezar a programar en java fue el diseño de un diagrama de clases para establecer una estructura adecuada para el proyecto.
+
+***
+
 A continuación se enumeran y se explican los distintos paquetes existentes en el proyecto java.
 ### beans
 En este paquete se incluyen las siguientes clases:
