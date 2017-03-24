@@ -28,7 +28,8 @@ En este paquete se incluyen las siguientes clases:
 * **Factura:** de forma similar a la calse Carrito, esta clase consiste en una lista (ArrayList) que se compone de objetos de la Clase detalle.
 Todas estas clases incluyen geters y seters, algunas de ellas tienen atributos que son clases definidas más adelante.
 
-### control
+### control  
+En este paquete se incluye la clase Main, que es la encargada de iniciar el programa.
 
 ### model
 Las clases incluidas en este paquete se utilizan para crear los atributos de algunas clases del paquete beans.
@@ -44,6 +45,6 @@ Las cinco primeras clases se utilizan en la clase Producto, la sexta en Factura 
 
 
 ### dao
-
+Los objetos de este paquetes suministran interfaces y conectan la aplicación con la [base de datos](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Base-de-datos).
 
 ### menu
