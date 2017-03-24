@@ -11,7 +11,7 @@ En la base de datos también se desarrollarán las relaciones entre las diferent
 
 ### Modelo ER
 Uno de los primeros pasos en la realización del proyecto fue el diseño de un modelo entidad-relación (ER) sobre el que se construiría la base de datos más adelante.
-![](https://drive.google.com/drive/folders/0B-oew63zHBInbGMzZnQya0p4a3c)
+![dfg](https://drive.google.com/drive/folders/0B-oew63zHBInbGMzZnQya0p4a3c)
 ### Tablas de la base de datos
 A continuación se muestran las diferentes tablas que se incluyen en la base de datos así como sus columnas y sus formatos:
 * Camiseta
