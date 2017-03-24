@@ -1,9 +1,20 @@
 # Proyecto en Java
+***
+
+>Contenidos:  
+>>[Diagrama de clases](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#diagrama-de-clases)  
+>>[beans](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#beans)  
+>>[control](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#control)  
+>>[model](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#model)  
+>>[dao](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#dao)  
+>>[menu](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#menu)
+
+***
 ### Diagrama de clases
 El primer paso antes de empezar a programar en java fue el diseño de un diagrama de clases para establecer una estructura adecuada para el proyecto.
 
-***
 
+## Paquetes
 A continuación se enumeran y se explican los distintos paquetes existentes en el proyecto java.
 ### beans
 En este paquete se incluyen las siguientes clases:
