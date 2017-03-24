@@ -3,6 +3,7 @@
 
 >Contenidos:  
 >>[Diagrama de clases](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#diagrama-de-clases)  
+>>[Paquetes](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#paquetes)  
 >>[beans](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#beans)  
 >>[control](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#control)  
 >>[model](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#model)  
@@ -10,7 +11,7 @@
 >>[menu](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#menu)
 
 ***
-### Diagrama de clases
+## Diagrama de clases
 El primer paso antes de empezar a programar en java fue el diseño de un diagrama de clases para establecer una estructura adecuada para el proyecto.
 
 
