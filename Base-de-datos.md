@@ -1,6 +1,6 @@
 # Base de datos
 La base de datos contendrá toda la información sobre los productos de la tienda y sus subclases, así como información sobre los clientes, los usuarios y las compras.
-En la base de datos también se desarrollarán las relaciones entre las diferentes entidades que la conforman
+En la base de datos también se desarrollarán las relaciones entre las diferentes entidades que la conforman.
 
 ***
 
@@ -11,7 +11,8 @@ En la base de datos también se desarrollarán las relaciones entre las diferent
 ***
 
 ### Modelo ER
-Uno de los primeros pasos en la realización del proyecto fue el diseño de un modelo entidad-relación (ER) sobre el que se construiría la base de datos más adelante.
+Uno de los primeros pasos en la realización del proyecto fue el diseño de un modelo entidad-relación (ER) sobre el que se construiría la base de datos más adelante.  
+![Modelo ER](https://github.com/CarlosCamposF/proyectoLucatic/blob/master/ModeloER.png)
 
 ### Tablas de la base de datos
 A continuación se muestran las diferentes tablas que se incluyen en la base de datos así como sus columnas y sus formatos:
