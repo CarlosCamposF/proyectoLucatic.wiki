@@ -5,7 +5,8 @@ En la base de datos también se desarrollarán las relaciones entre las diferent
 ***
 
 >Contenidos:  
->>  
+>>[Modelo ER](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Base-de-datos#modelo-er)  
+>>[Tablas de la base de datos](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Base-de-datos#tablas-de-la-base-de-datos)
 
 ***
 
