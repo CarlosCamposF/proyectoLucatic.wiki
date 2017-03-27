@@ -42,4 +42,22 @@ En cada una de las versiones del proyecto se han ido definiendo los sucesivos Sp
   * Backoffice
   * Diseño frontend (index)
   * Diseño e implementación de menús
-  * Test backoffice
+  * Test backoffice  
+### Versión 1.4
+* Sprint 1 (finalizado el martes 14):
+  * Crear modelo ER en papel y en el programa DIA. 
+  * Crear la base de datos con MySQL Workbench.
+* Sprint 2 (finalizado el jueves 16):  
+  * Crear el diagrama de clases y el diagrama de casos de uso.
+  * Introducir datos en la base de datos y realizar consultas para comprobar que funciona.
+  * Realizar un repositorio y la documentación.
+* Sprint 3 (finalizado el martes 21):
+  * Implementar clases
+  * Implementar DAO (sin terminar, continua en el sprint 4)
+  * Backoffice
+  * Diseño frontend (index)
+  * Diseño e implementación de menús
+  * Test backoffice  
+* Sprint 4
+  * Implementar DAO
+  * Creación de proyecto web
