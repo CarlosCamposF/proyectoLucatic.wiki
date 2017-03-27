@@ -44,6 +44,14 @@ Las cinco primeras clases se utilizan en la clase Producto, la sexta en Factura 
 
 
 ### dao
-Los objetos de este paquetes suministran interfaces y conectan la aplicación con la [base de datos](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Base-de-datos).
+Los objetos de este paquetes suministran interfaces y conectan la aplicación con la [base de datos](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Base-de-datos). Así, primero se creó una interfaz, llamada GestorDAO, en la que se definen los métodos para crear, eliminar, actualizar y obtener objetos. Estos metodos se utilizan en las otras clases DAO existentes.  
+Las clases de las que se crearon DAOs son:
+* Categoría
+* Cliente
+* Color
+* Género
+* Producto
+* Rol
+* Tipo de pago
 
 ### menu
