@@ -55,4 +55,4 @@ Las clases de las que se crearon DAOs son:
 * Usuario
 
 ### menu
-En este paquete está la clase MenuPrincipal, que inicia un menú desde el que se puede elegir el test interactivo a aejecutar.
+En este paquete está la clase MenuPrincipal, que inicia un menú desde el que se puede elegir el test interactivo a ejecutar.
