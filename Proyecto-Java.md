@@ -12,7 +12,8 @@
 
 ***
 ## Diagrama de clases
-El primer paso antes de empezar a programar en java fue el diseño de un diagrama de clases para establecer una estructura adecuada para el proyecto.
+El primer paso antes de empezar a programar en java fue el diseño de un diagrama de clases para establecer una estructura adecuada para el proyecto.  
+[Diagrama de clases](https://github.com/CarlosCamposF/proyectoLucatic/blob/master/Diagrama%20clases%20v5.png)
 
 
 ## Paquetes
