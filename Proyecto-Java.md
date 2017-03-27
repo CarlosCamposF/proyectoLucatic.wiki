@@ -28,7 +28,7 @@ En este paquete se incluyen las siguientes clases:
 Todas estas clases incluyen geters y seters, algunas de ellas tienen atributos que son clases definidas más adelante.
 
 ### control  
-En este paquete se incluye la clase Main, que es la encargada de iniciar el programa.
+En este paquete se incluye la clase Main, que es la encargada de iniciar el programa. También contiene test que prueban el correcto funcionamiento del programa.
 
 ### model
 Las clases incluidas en este paquete se utilizan para crear los atributos de algunas clases del paquete beans.
