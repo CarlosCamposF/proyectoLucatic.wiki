@@ -49,9 +49,11 @@ Las clases de las que se crearon DAOs son:
 * Categoría
 * Cliente
 * Color
+* Detalle
 * Género
 * Producto
 * Rol
 * Tipo de pago
+* Usuario
 
 ### menu
