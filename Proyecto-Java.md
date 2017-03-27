@@ -13,9 +13,7 @@
 ***
 ## Diagrama de clases
 El primer paso antes de empezar a programar en java fue el diseño de un diagrama de clases para establecer una estructura adecuada para el proyecto.  
-[Diagrama de clases](https://github.com/CarlosCamposF/proyectoLucatic/blob/master/Diagrama%20clases%20v5.png)
-
-
+![Diagrama de clases](https://github.com/CarlosCamposF/proyectoLucatic/blob/master/Diagrama%20clases%20v5.png)
 ## Paquetes
 A continuación se enumeran y se explican los distintos paquetes existentes en el proyecto java.
 ### beans
