@@ -27,9 +27,6 @@ En este paquete se incluyen las siguientes clases:
 * **Factura:** de forma similar a la calse Carrito, esta clase consiste en una lista (ArrayList) que se compone de objetos de la Clase detalle.
 Todas estas clases incluyen geters y seters, algunas de ellas tienen atributos que son clases definidas más adelante.
 
-### control  
-En este paquete se incluye la clase Main, que es la encargada de iniciar el programa. También contiene test que prueban el correcto funcionamiento del programa.
-
 ### model
 Las clases incluidas en este paquete se utilizan para crear los atributos de algunas clases del paquete beans.
 * Categoría
@@ -39,9 +36,10 @@ Las clases incluidas en este paquete se utilizan para crear los atributos de alg
 * Talla
 * TipoPago
 * Rol
-Las cinco primeras clases se utilizan en la clase Producto, la sexta en Factura y la séptima en Usuario.
+Las cinco primeras clases se utilizan en la clase Producto, la sexta en Factura y la séptima en Usuario.  
 
-
+### control  
+En este paquete se incluye la clase Main, que es la encargada de iniciar el programa. También contiene clases con métodos que permiten crear, borrar, modificar o listar los elementos de las categorias definidas en el apartado enterior.
 
 ### dao
 Los objetos de este paquetes suministran interfaces y conectan la aplicación con la [base de datos](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Base-de-datos). Así, primero se creó una interfaz, llamada GestorDAO, en la que se definen los métodos para crear, eliminar, actualizar y obtener objetos. Estos metodos se utilizan en las otras clases DAO existentes.  
@@ -57,3 +55,4 @@ Las clases de las que se crearon DAOs son:
 * Usuario
 
 ### menu
+En este paquete está la clase MenuPrincipal, que inicia un menú desde el que se puede elegir el test interactivo a aejecutar.
