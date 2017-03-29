@@ -3,6 +3,7 @@
 
 >Contenidos:  
 >>[Diagrama de clases](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#diagrama-de-clases)  
+***
 >>[Paquetes](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#paquetes)  
 >>>[beans](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#beans)  
 >>>[control](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#control)  
@@ -10,6 +11,7 @@
 >>>[dao](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#dao)  
 >>>[menu](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#menu)  
 >>>[servlets](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#servlets)  
+***
 >>[WebContent](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#webcontent)
 
 ***
