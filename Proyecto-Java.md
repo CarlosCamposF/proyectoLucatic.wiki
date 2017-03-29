@@ -2,6 +2,7 @@
 ***
 
 >Contenidos:  
+***
 >>[Diagrama de clases](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#diagrama-de-clases)  
 ***
 >>[Paquetes](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#paquetes)  
