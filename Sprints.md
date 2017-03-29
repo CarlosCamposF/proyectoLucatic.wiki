@@ -8,7 +8,8 @@ En cada una de las versiones del proyecto se han ido definiendo los sucesivos Sp
 >>[Versión 1.0](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-10)  
 >>[Versión 1.1](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-11)   
 >>[Versión 1.2](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-12)  
->>[Versión 1.3](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-13) 
+>>[Versión 1.3](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-13)  
+>>[Versión 1.4](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Sprints#versión-14)  
 
 ***
 
@@ -61,3 +62,8 @@ En cada una de las versiones del proyecto se han ido definiendo los sucesivos Sp
 * Sprint 4
   * Implementar DAO
   * Creación de proyecto web
+  * Creación de JPS
+  * Implementación de frontend con JPS y Java
+  * Crear sevlets
+  * Incluir los HTML en el proyecto
+  * Edición de la base de datos
