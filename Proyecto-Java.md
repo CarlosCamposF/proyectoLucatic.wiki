@@ -56,3 +56,6 @@ Las clases de las que se crearon DAOs son:
 
 ### menu
 En este paquete está la clase MenuPrincipal, que inicia un menú desde el que se puede elegir el test interactivo a ejecutar.
+
+### servlets
+En este paquete se guardan las clases servlet que se utilizan para poner en contacto los DAOs con las páginas html correspondientes.
