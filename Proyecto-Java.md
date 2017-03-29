@@ -8,7 +8,9 @@
 >>>[control](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#control)  
 >>>[model](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#model)  
 >>>[dao](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#dao)  
->>>[menu](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#menu)
+>>>[menu](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#menu)  
+>>>[servlets](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#servlets)
+>>[WebContent](https://github.com/CarlosCamposF/proyectoLucatic/wiki/Proyecto-Java#webcontent)
 
 ***
 ## Diagrama de clases
@@ -58,4 +60,8 @@ Las clases de las que se crearon DAOs son:
 En este paquete está la clase MenuPrincipal, que inicia un menú desde el que se puede elegir el test interactivo a ejecutar.
 
 ### servlets
-En este paquete se guardan las clases servlet que se utilizan para poner en contacto los DAOs con las páginas html correspondientes.
+En este paquete se guardan las clases servlet que se utilizan para poner en contacto los DAOs con las páginas html y jps correspondientes.
+
+## WebContent
+En el proyecto java existe también una carpeta llamada WebContent en la que se guardan todas las páginas html y jps que serán la cara visible de la web de venta de camisetas.
+En esta carpeta también están los archivos css de bootstrap que definen la estética de la web.
